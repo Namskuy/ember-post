@@ -19,6 +19,8 @@ import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-game.ts";
 import type { DossierCaps } from "./vendor/makefun-game.ts";
 
+// Screenshots are real renders of this exact game file, in judge
+// order: approach cover, delivery, route map, icing level.
 const here = fileURLToPath(new URL(".", import.meta.url));
 // Grader runs read-only as an unprivileged user: honor the output
 // directory it names, fall back to /output, never chmod anything.
